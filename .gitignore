@@ -1,0 +1,12 @@
+.env
+*.key
+*.pem
+*.db
+*.sqlite
+*.log
+node_modules/
+dist/
+build/
+coverage/
+private/
+secrets/
